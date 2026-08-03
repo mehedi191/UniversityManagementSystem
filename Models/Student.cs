@@ -1,14 +1,18 @@
-﻿namespace UniversityManagementSystem.Models;
+﻿namespace ums.Models;
 
 public class Student
 {
-    public int Id { get; set; }
+    public int StudentId { get; set; }
 
     public string FullName { get; set; } = string.Empty;
 
-    public DateTime DateOfBirth { get; set; }
+    public string Email { get; set; } = string.Empty;
 
-    public decimal TuitionFee { get; set; }
+    public int Age { get; set; }
+
+    public decimal Cgpa { get; set; }
+
+    public DateTime DateOfBirth { get; set; }
 
     public bool IsActive { get; set; }
 }
